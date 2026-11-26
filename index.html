@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EmojiSearch | Busca de emojis</title>
+  <meta name="description" content="Busque emojis por nome em português, navegue por categoria, escolha o tom de pele e copie com um clique.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <h1 class="marca">Emoji<span>Search</span> <span class="pisca" id="pisca" aria-hidden="true">😀</span></h1>
+    <div class="busca-wrap">
+      <input type="search" id="busca" placeholder="Busque em português: café, festa, coração…" aria-label="Buscar emoji" autocomplete="off">
+      <span class="atalho">/</span>
+    </div>
+    <div class="tons" role="radiogroup" aria-label="Tom de pele" id="tons"></div>
+  </header>
+
+  <nav class="cats" id="cats" aria-label="Categorias"></nav>
+
+  <main class="app">
+    <section class="recentes" id="sec-recentes" hidden><h2>Usados recentemente <button class="link" id="limpar-rec">limpar</button></h2><div class="grade" id="recentes"></div></section>
+    <section id="resultados"></section>
+    <p class="nada" id="nada" hidden>Nenhum emoji encontrado 🤷 — tente outra palavra.</p>
+  </main>
+
+  <aside class="bandeja" id="bandeja" aria-label="Emojis escolhidos">
+    <div class="bandeja__txt" id="selecao" aria-live="polite"><span class="ph">Clique nos emojis para juntar vários e copiar de uma vez</span></div>
+    <button class="icone" id="apagar-um" aria-label="Apagar último">⌫</button>
+    <button class="btn" id="copiar-tudo">Copiar</button>
+  </aside>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script src="js/emojis.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
